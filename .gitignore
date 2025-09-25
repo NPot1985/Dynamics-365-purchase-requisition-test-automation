@@ -1,0 +1,43 @@
+# Node dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Playwright artifacts
+playwright-report/
+blob-report/
+allure-results/
+playwright/.cache/
+trace*/
+**/trace.zip
+*.trace.zip
+
+# Test result logs
+logs/
+*.log
+!README.md.log
+coverage/
+
+# IDE/editor
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# OS
+*.swp
+
+# Generated storage/auth state
+storage/
+
+# Custom test output directories
+test-results/
+trace-inspect/
+trace-inspect-new/
+
+# npm cache
+.npm/
+
